@@ -1,0 +1,14 @@
+api-gateway/node_modules
+api-gateway/.env
+
+cron-producer/node_modules
+cron-producer/.env
+
+event-producer/node_modules
+event-producer/.env
+
+notification-processor/node_modules
+notification-processor/.env
+
+websocket-gateway/node_modules
+websocket-gateway/.env
